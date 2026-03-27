@@ -1,0 +1,13 @@
+__pycache__
+png*
+popularity.png
+correlation.png
+env
+runtime.png
+.ipynb_checkpoints
+app_old.py
+Movie_Recommendation_System.ipynb
+datasets
+instructions.txt
+.DS_Store
+artifacts*
